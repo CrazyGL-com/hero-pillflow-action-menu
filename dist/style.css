@@ -1,0 +1,47 @@
+crazygl-hero[data-crazygl="pillflow-action-menu"] crazygl-content { position: absolute; inset: 0; z-index: 1; display: grid; place-items: center; padding: 24px; }
+crazygl-hero[data-crazygl="pillflow-action-menu"] .crazygl-pfm-wrap { text-align: center; }
+crazygl-hero[data-crazygl="pillflow-action-menu"] .crazygl-pfm-heading { font-size: clamp(18px, 2.6vw, 28px); margin-bottom: 18px; }
+crazygl-hero[data-crazygl="pillflow-action-menu"] .crazygl-pfm-row { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+
+crazygl-hero[data-crazygl="pillflow-action-menu"] .crazygl-pfm-pill {
+	display: inline-flex;
+	align-items: center;
+	gap: 0;
+	padding: 14px 20px;
+	border-radius: 9999px;
+	border: 0;
+	cursor: pointer;
+	font: inherit;
+	background: var(--cgl-pfm-bg, #13161f);
+	color: var(--cgl-pfm-text, #ffffff);
+	transition: gap 320ms cubic-bezier(0.22, 1, 0.36, 1), background 240ms;
+}
+crazygl-hero[data-crazygl="pillflow-action-menu"] .crazygl-pfm-pill:hover,
+crazygl-hero[data-crazygl="pillflow-action-menu"] .crazygl-pfm-pill:focus-visible {
+	gap: 10px;
+	background: var(--cgl-pfm-active-bg, #5b8def);
+}
+crazygl-hero[data-crazygl="pillflow-action-menu"] .crazygl-pfm-icon { font-size: 20px; line-height: 1; }
+
+/* The OUTER label slot is what animates — its width transitions from
+   0 to the JS-measured natural width of the inner span, so the full
+   320ms of interpolation maps to actual visible motion. Animating
+   `max-width: 0 → 200px` looked like a pop because the rendered width
+   saturated at the content's natural ~30px within the first ~50ms
+   and stopped changing for the rest of the transition. */
+crazygl-hero[data-crazygl="pillflow-action-menu"] .crazygl-pfm-label {
+	display: inline-block;
+	width: 0;
+	overflow: hidden;
+	white-space: nowrap;
+	font-size: 15px;
+	transition: width 320ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+crazygl-hero[data-crazygl="pillflow-action-menu"] .crazygl-pfm-pill:hover .crazygl-pfm-label,
+crazygl-hero[data-crazygl="pillflow-action-menu"] .crazygl-pfm-pill:focus-visible .crazygl-pfm-label {
+	width: var(--cgl-pfm-label-w, 100px);
+}
+crazygl-hero[data-crazygl="pillflow-action-menu"] .crazygl-pfm-label-inner {
+	display: inline-block;
+	white-space: nowrap;
+}

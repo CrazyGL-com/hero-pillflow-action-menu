@@ -1,0 +1,118 @@
+{
+  "name": "Pillflow Action Menu",
+  "slug": "pillflow-action-menu",
+  "version": 1,
+  "description": "A row of pill-shaped action buttons where each pill expands its label on hover \u2014 Apple-tab-bar grade affordance.",
+  "dependencies": [],
+  "authorName": "@ybouane",
+  "authorUrl": "https://x.com/ybouane",
+  "tags": [
+    "pill",
+    "menu",
+    "typography"
+  ],
+  "category": "Typography",
+  "featured": false,
+  "dateCreated": 1781222400000,
+  "poster": "/images/heroes/pillflow-action-menu.png",
+  "install": {
+    "package": "@crazygl/hero-pillflow-action-menu"
+  },
+  "config": {
+    "managedWidth": true,
+    "innerWidth": 1200,
+    "managedHeight": true,
+    "defaultHeight": 720,
+    "styleInheritance": "none",
+    "usesCanvas": false,
+    "usesWebGL": false,
+    "usesThree": false,
+    "pointerTracking": false,
+    "resizeTracking": true,
+    "scrollTracking": false,
+    "supportsImages": false,
+    "supportsTransparency": true,
+    "interactive": true,
+    "supportsFontCustomization": true,
+    "interactivityModes": [
+      "pointer"
+    ],
+    "interactivity": "pointer"
+  },
+  "customizer": {
+    "sections": [
+      {
+        "label": "Pills",
+        "fields": [
+          {
+            "id": "items",
+            "label": "Items (icon | label per line)",
+            "type": "textarea",
+            "default": "\u25b6 | play\n\u2665 | favorite\n\uff0b | add\n\u2197 | share\n\u22ef | more"
+          },
+          {
+            "id": "heading",
+            "label": "Heading",
+            "type": "text",
+            "default": "Quick actions"
+          }
+        ]
+      },
+      {
+        "label": "Style",
+        "fields": [
+          {
+            "id": "pillBg",
+            "label": "Pill colour",
+            "type": "color",
+            "default": "#13161f"
+          },
+          {
+            "id": "pillText",
+            "label": "Pill text",
+            "type": "color",
+            "default": "#ffffff"
+          },
+          {
+            "id": "activeBg",
+            "label": "Active pill colour",
+            "type": "color",
+            "default": "#5b8def"
+          },
+          {
+            "id": "headingFontFamily",
+            "label": "Font",
+            "type": "font",
+            "default": "Inter"
+          },
+          {
+            "id": "headingFontWeight",
+            "label": "Weight",
+            "type": "slider",
+            "default": 600,
+            "min": 100,
+            "max": 900,
+            "step": 100
+          }
+        ]
+      },
+      {
+        "label": "Backdrop",
+        "fields": [
+          {
+            "id": "transparentBackground",
+            "label": "Transparent background",
+            "type": "toggle",
+            "default": false
+          },
+          {
+            "id": "bgColor",
+            "label": "Background",
+            "type": "color",
+            "default": "#0a0c14"
+          }
+        ]
+      }
+    ]
+  }
+}
